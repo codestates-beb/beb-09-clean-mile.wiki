@@ -1,0 +1,30 @@
+# Team Introduction
+
+## Contributors
+
+<img src="https://github.com/codestates-beb/beb-09-clean-mile/assets/126757767/595637c8-071f-44d9-9f30-c7a54789b7e6" width="150" height="150"/> | <img src="https://github.com/codestates-beb/beb-09-clean-mile/assets/126757767/c3683fb3-c91a-40a6-9ee4-d4aec3972ba4" width="150" height="150"/> |  <img src="https://github.com/codestates-beb/beb-09-clean-mile/assets/126757767/b9d19529-5d25-459d-b6f3-0452912f00d5" width="150" height="150"/> | <img src="https://avatars.githubusercontent.com/u/126757767?v=4" width="150" height="150"/> 
+-- | -- | -- | --
+[piatoss3612](https://github.com/piatoss3612) | [KimSeoYeon23](https://github.com/KimSeoYeon23) | [dlwltn98](https://github.com/dlwltn98) |[dokpark21](https://github.com/dokpark21)
+이효확 | 김서연 | 이지수 | 박상현
+
+## Role
+
+### 이효확
+* Role :
+* Position :
+* Stack :
+
+### 김서연
+* Role :
+* Position :
+* Stack :
+
+### 이지수
+* Role :
+* Position :
+* Stack :
+
+### 박상현
+* Role :
+* Position :
+* Stack :
