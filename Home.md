@@ -6,7 +6,8 @@
 - Clean Mile
 
 ## Logo
-![image](https://github.com/codestates-beb/beb-09-clean-mile/assets/126757767/dae3dc65-06e3-4fa2-b605-c6b3f62c90e5)
+![image](https://github.com/codestates-beb/beb-09-clean-mile/assets/126757767/7efde073-9a8a-4a2c-8999-bf765a77b9cd)
+
 
 ## 프로젝트 기간
 
